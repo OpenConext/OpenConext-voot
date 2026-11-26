@@ -5,6 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 8.1.1
+- Updat Java in container to 21.0.13.1
+
 ## 8.1.0
 
 - Removed the custom `CachingOpaqueTokenIntrospector`; access tokens are now introspected on every request with Spring's `SpringOpaqueTokenIntrospector`. The `checkToken.cache` property is no longer used
